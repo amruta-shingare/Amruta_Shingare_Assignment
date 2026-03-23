@@ -1,0 +1,161 @@
+body{
+  margin:0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #f1f5f9;
+}
+header{
+  position: fixed;
+  top: -70px;
+  width: 100%;
+  background: #4f46e5;
+  color: white;
+  text-align: center;
+  padding: 8px;  
+  font-size: 14px;
+  font-weight: 500;
+  transition: top 0.4s ease;
+  z-index: 1000;
+}
+
+.show{
+  top: 0;
+}
+.navbar{
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  color: white;
+  padding: 12px 30px;  
+  display: flex;
+  align-items: center;
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.navbar h2{
+  margin: 0;
+  letter-spacing: 0.5px;
+}
+.hero{
+  height: 180px;   
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.container{
+  text-align: center;
+  margin-top: 50px;
+  padding: 15px;
+}
+h1, h2{
+  color: #1e293b;
+  font-weight: 600;
+  margin-bottom: 15px;  
+}
+.carousel{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;  
+  flex-wrap: wrap;
+}
+.nav-btn{
+  background: #6366f1;
+  color: white;
+  border: none;
+  width: 34px;  
+  height: 34px;
+  font-size: 14px;
+  cursor: pointer;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+}
+
+.nav-btn:hover{
+  background: #4f46e5;
+  transform: scale(1.1);
+}
+.img-box{
+  position: relative;
+  width: 380px;   
+  height: 240px;
+  border-radius: 12px;
+  overflow: hidden;
+  background: white;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+.img-box img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease, opacity 0.4s ease;
+  cursor: zoom-in;
+}
+
+.img-box img:hover{
+  transform: scale(1.05);
+}
+.zoom{
+  position: absolute;
+  left: 400px;
+  top: 0;
+  width: 180px;
+  height: 180px;
+  border: 1px solid #ddd;
+  display: none;
+  background-repeat: no-repeat;
+  background-color: white;
+}
+
+.extra{
+  padding: 20px;
+  text-align: center;
+  color: #555;
+}
+
+@media (max-width: 1024px){
+  .img-box{
+    width: 300px;
+    height: 200px;
+  }
+
+  .zoom{
+    left: 320px;
+  }
+}
+
+@media (max-width: 768px){
+  .carousel{
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .img-box{
+    width: 90%;
+    height: auto;
+  }
+
+  .img-box img{
+    height: auto;
+  }
+
+  .zoom{
+    display: none !important;
+  }
+
+  .nav-btn{
+    width: 32px;
+    height: 32px;
+  }
+}
+
+@media (max-width: 480px){
+  h1{
+    font-size: 18px;
+  }
+
+  .navbar{
+    padding: 10px;
+  }
+}
